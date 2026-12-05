@@ -1,0 +1,55 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f6fa; color: #1f2430; }
+.header { display: flex; align-items: center; gap: 16px; padding: 12px 24px; background: #fff; border-bottom: 1px solid #e3e6ee; }
+.header a { text-decoration: none; color: #3b5bdb; }
+.spacer { flex: 1; }
+.badge { background: #3b5bdb; color: #fff; padding: 2px 10px; border-radius: 12px; font-size: 12px; }
+.main { max-width: 960px; margin: 24px auto; padding: 0 24px; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #eef0f6; }
+th { background: #fafbfe; font-size: 13px; color: #667; }
+.filters { display: flex; gap: 12px; margin-bottom: 16px; }
+select, input, button { padding: 8px 12px; border: 1px solid #ccd; border-radius: 6px; font-size: 14px; }
+button { background: #3b5bdb; color: #fff; border: none; cursor: pointer; }
+button:disabled { background: #b8bed4; cursor: not-allowed; }
+.status { padding: 2px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+.status.SUCCESS { background: #d3f9d8; color: #2b8a3e; }
+.status.FAILED { background: #ffe3e3; color: #c92a2a; }
+.status.PENDING { background: #fff3bf; color: #e67700; }
+.status.REFUNDED { background: #e5dbff; color: #6741d9; }
+.login { display: grid; place-items: center; height: 100vh; }
+.card { display: flex; flex-direction: column; gap: 12px; background: #fff; padding: 32px; border-radius: 12px; width: 300px; box-shadow: 0 4px 20px rgba(0,0,0,.08); }
+.error { color: #c92a2a; }
+.hint { font-size: 12px; color: #889; }
+.events li { margin: 6px 0; }
+.goalbar { background: #fff; border: 1px solid #e3e6ee; border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+.goalbar form { display: flex; gap: 8px; }
+.goalbar input { flex: 1; font-size: 15px; padding: 12px 14px; }
+.examples { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.chip { background: #edf2ff; color: #3b5bdb; border: 1px solid #d0dbff; border-radius: 16px; padding: 5px 12px; font-size: 13px; }
+.clarify { background: #fff9db; border-radius: 8px; padding: 10px 12px; margin: 12px 0 0; }
+.outcome { margin: 12px 0 0; padding: 10px 12px; border-radius: 8px; }
+.outcome.done { background: #d3f9d8; }
+.outcome.stopped { background: #fff3bf; }
+.outcome.error { background: #ffe3e3; }
+.link { background: none; color: #3b5bdb; text-decoration: underline; padding: 0 0 0 10px; }
+.timeline { background: #fff; border: 1px solid #e3e6ee; border-radius: 12px; padding: 12px 16px; margin-bottom: 16px; }
+.timeline h4 { margin: 0 0 8px; }
+.timeline ol { list-style: none; margin: 0; padding: 0; }
+.step { display: flex; gap: 10px; padding: 8px 0; border-bottom: 1px solid #f0f1f6; }
+.step:last-child { border-bottom: none; }
+.step .icon { width: 24px; text-align: center; }
+.step-title { font-weight: 600; }
+.step-title code { margin-left: 8px; font-weight: 400; font-size: 12px; color: #667; }
+.step-msg { font-size: 14px; color: #444; margin-top: 2px; }
+.step.DENIED .step-msg { color: #c92a2a; }
+.step.FAILED .step-msg { color: #c92a2a; }
+.step.pending { opacity: .5; }
+.status.DENIED { background: #ffe3e3; color: #c92a2a; }
+.status.CLARIFY { background: #e7f5ff; color: #1971c2; }
+.audit-head { display: flex; justify-content: space-between; align-items: center; }
+.run { margin-bottom: 20px; }
+.run-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap; }
+.run-meta { color: #889; font-size: 13px; margin-left: auto; }
+.header nav { display: flex; gap: 16px; }
+.nowrap { white-space: nowrap; }
+.table-wrap { overflow-x: auto; }
