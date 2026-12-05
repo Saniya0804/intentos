@@ -19,15 +19,12 @@ async function main() {
   await db.transaction.deleteMany();
   await db.user.deleteMany();
 // Reset ID counters so IDs start from 1 again
-  await db.$executeRawUnsafe('ALTER TABLE `AuditLog` AUTO_INCREMENT = 1');
-  await db.$executeRawUnsafe('ALTER TABLE `TransactionEvent` AUTO_INCREMENT = 1');
-  await db.$executeRawUnsafe('ALTER TABLE `Transaction` AUTO_INCREMENT = 1');
-  await db.$executeRawUnsafe('ALTER TABLE `User` AUTO_INCREMENT = 1');
+ 
   const hash = await bcrypt.hash('password123', 10);
   await db.user.createMany({
-    data: [
-      { email: 'admin@demo.com', password: hash, role: 'ADMIN' },
-      { email: 'support@demo.com', password: hash, role: 'SUPPORT' },
+        data: [
+      { id: 1, email: 'admin@demo.com', password: hash, role: 'ADMIN' },
+      { id: 2, email: 'support@demo.com', password: hash, role: 'SUPPORT' },
     ],
   });
 
@@ -62,6 +59,7 @@ async function main() {
 
     await db.transaction.create({
       data: {
+         id: i + 1,
         customerName: pick(names),
         amount: Math.round((500 + Math.random() * 9500) * 100) / 100,
         status,
