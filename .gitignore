@@ -3,3 +3,8 @@ node_modules
 server/generated
 client/dist
 *.log
+
+server/.agents
+server/.claude
+server/.windsurf
+server/skills-lock.json
